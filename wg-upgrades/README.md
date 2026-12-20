@@ -8,7 +8,7 @@ Oversees upgrades of upstream dependencies; specifically Chromium and Node.
 | ------------------------------------------- | ---------------------- | ---------------------------- | -------- |
 | <img src="https://github.com/codebytere.png" width=100 alt="@codebytere"> | Shelley Vohr [@codebytere](https://github.com/codebytere) | **Chair** | CET (Berlin) |
 | <img src="https://github.com/deepak1556.png" width=100 alt="@deepak1556"> | Deepak Mohan [@deepak1556](https://github.com/deepak1556) | Member | JST (Nagano) |
-| <img src="https://github.com/marshallofsound.png" width=100 alt="@marshallofsound"> | Samuel Attard [@MarshallOfSound](https://github.com/marshallofsound) | Member | PST (Vancouver) |
+| <img src="https://github.com/marshallofsound.png" width=100 alt="@marshallofsound"> | Samuel Attard [@MarshallOfSound](https://github.com/marshallofsound) | Member | PT |
 | <img src="https://github.com/ckerr.png" width=100 alt="@ckerr"> | Charles Kerr [@ckerr](https://github.com/ckerr) | Member | CST (New Orleans) |
 | <img src="https://github.com/clavin.png" width=100 alt="@clavin"> | Calvin Watford [@clavin](https://github.com/clavin) | Member | MST (Salt Lake City) |
 | <img src="https://github.com/VerteDinde.png" width=100 alt="@VerteDinde"> | Keeley Hammond [@VerteDinde](https://github.com/VerteDinde) | Member | PST (Portland) |
