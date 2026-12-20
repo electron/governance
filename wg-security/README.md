@@ -7,7 +7,7 @@ incidents, and oversees rollout of fixes.
 
 | Avatar | Name | Role | Time Zone |
 | ------------------------------------------- | ---------------------- | ---------------------------- | -------- |
-| <img src="https://github.com/marshallofsound.png" width=100 alt="@MarshallOfSound"> | Samuel Attard [@MarshallOfSound](https://github.com/MarshallOfSound) | **Chair** | PST (Vancouver) |
+| <img src="https://github.com/marshallofsound.png" width=100 alt="@MarshallOfSound"> | Samuel Attard [@MarshallOfSound](https://github.com/MarshallOfSound) | **Chair** | PT |
 | <img src="https://github.com/deepak1556.png" width=100 alt="@deepak1556"> | Deepak Mohan [@deepak1556](https://github.com/deepak1556) | Member | JST (Nagano) |
 | <img src="https://github.com/VerteDinde.png" width=100 alt="@VerteDinde"> | Keeley Hammond [@VerteDinde](https://github.com/VerteDinde) | Member | PST |
 | <img src="https://github.com/codebytere.png" width=100 alt="@codebytere"> | Shelley Vohr [@codebytere](https://github.com/codebytere) | Member | CET (Berlin) |

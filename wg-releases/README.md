@@ -10,7 +10,7 @@ Oversees all release branches, and tooling to support releases.
 | <img src="https://github.com/jkleinsc.png" width=100 alt="@jkleinsc"> | John Kleinschmidt [@jkleinsc](https://github.com/jkleinsc) | Member | ET (Harrisburg) |
 | <img src="https://github.com/ckerr.png" width=100 alt="@ckerr"> | Charles Kerr [@ckerr](https://github.com/ckerr) | Member | CT (New Orleans) |
 | <img src="https://github.com/vertedinde.png" width=100 alt="@vertedinde"> | Keeley Hammond [@VerteDinde](https://github.com/vertedinde) | Member | PT (Portland) |
-| <img src="https://github.com/marshallofsound.png" width=100 alt="@marshallofsound"> | Samuel Attard [@MarshallOfSound](https://github.com/marshallofsound) | Member | PT (Vancouver) |
+| <img src="https://github.com/marshallofsound.png" width=100 alt="@marshallofsound"> | Samuel Attard [@MarshallOfSound](https://github.com/marshallofsound) | Member | PT |
 | <img src="https://github.com/mlaurencin.png" width=100 alt="@mlaurencin"> | Michaela Laurencin [@mlaurencin](https://github.com/mlaurencin) | Member | ET (Boston) |
 | <img src="https://github.com/clavin.png" width=100 alt="@clavin"> | Calvin Watford [@clavin](https://github.com/clavin) | Member | MT (Salt Lake City) |
 | <img src="https://github.com/georgexu99.png" width=100 alt="@georgexu99"> | George Xu [@georgexu99](https://github.com/georgexu99) | Member | PT (Seattle) |
